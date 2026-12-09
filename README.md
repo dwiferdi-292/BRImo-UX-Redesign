@@ -9,6 +9,7 @@ BRImo-UX-Redesign/
 ├── README.md        (PRD lengkap + peta dokumen)
 ├── CHANGELOG.md
 ├── AGENTS.md        (instruksi AI coding agent)
+├── WIREFRAME.md     (Worksheet 12: alur layar, blueprint wireframe, checklist)
 ├── PRD/
 │   └── PRD_BRImo.md
 ├── UX-Skill/
@@ -16,6 +17,8 @@ BRImo-UX-Redesign/
 │   ├── DESIGN-SYSTEM.md
 │   ├── INTERACTION-SPEC.md
 │   └── ACCEPTANCE-CRITERIA.md
+├── prototype-ws12/  (prototype Worksheet 12 versi asli, index.html)
+├── docs/            (wireframe/ dan screenshots/ 9 layar)
 └── src/             (source code aplikasi: index.html)
 ```
 
@@ -29,9 +32,24 @@ BRImo-UX-Redesign/
 | [UX-Skill/INTERACTION-SPEC.md](UX-Skill/INTERACTION-SPEC.md) | Perilaku interaksi |
 | [UX-Skill/ACCEPTANCE-CRITERIA.md](UX-Skill/ACCEPTANCE-CRITERIA.md) | Kriteria penerimaan dan pengujian |
 | [AGENTS.md](AGENTS.md) | Panduan untuk AI coding agent |
+| [WIREFRAME.md](WIREFRAME.md) | Worksheet 12: alur layar, blueprint wireframe, checklist, interaktivitas |
+| [prototype-ws12/](prototype-ws12/) | Kode prototype Worksheet 12 versi asli |
 | [CHANGELOG.md](CHANGELOG.md) | Catatan perubahan |
 
 Hubungan: Worksheet 8 (User Need) → PRD → UX-SPEC → DESIGN-SYSTEM dan INTERACTION-SPEC → ACCEPTANCE-CRITERIA; AGENTS.md mengarahkan agent memakai semuanya.
+
+
+## Worksheet 12 — Wireframe & Prototype
+
+| Item | Link |
+|---|---|
+| Dokumentasi wireframe | [WIREFRAME.md](WIREFRAME.md) |
+| Kode prototype Worksheet 12 (asli, 8 layar) | [prototype-ws12/index.html](prototype-ws12/index.html) · demo: https://dwiferdi-292.github.io/BRImo-UX-Redesign/prototype-ws12/ (juga https://candid-gecko-094b06.netlify.app) |
+| Aplikasi Eksperimen B (9 layar) | [src/index.html](src/index.html) · demo: https://dwiferdi-292.github.io/BRImo-UX-Redesign/ |
+| Mode wireframe | tambahkan `#home&wf` pada URL demo |
+| Pembanding Eksperimen A | https://github.com/dwiferdi-292/BRImo-PRD-Only |
+
+Alur utama: Beranda → Menu Transfer → Input Detail → **Konfirmasi Detail Transfer** → Verifikasi (simulasi) → Status Berhasil / Belum Pasti → Bukti Transaksi; Riwayat Transaksi dari Beranda.
 
 ## Status
 
