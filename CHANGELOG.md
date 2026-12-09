@@ -2,6 +2,11 @@
 
 Format mengikuti Keep a Changelog. Hanya mencatat perubahan yang benar-benar terjadi.
 
+## [2026-12-09] Laporan Worksheet 12
+
+### Diubah
+- `Laporan_Worksheet_12_BRImo.docx`: ditambah bagian 5 Wireframe & Prototype (Screen Architecture Flow, Wireframe Checklist, Prototype Interactivity Link, Link GitHub), struktur repository terbaru, link prototype dan WIREFRAME.md, serta status kriteria AC v1.1.
+
 ## [2026-12-09] Kelengkapan dokumen UX Skill (v1.1)
 
 ### Diubah

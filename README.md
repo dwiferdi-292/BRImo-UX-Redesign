@@ -15,6 +15,7 @@ BRImo-UX-Redesign/
 ├── AGENTS.md               (instruksi AI coding agent)
 ├── WIREFRAME.md            (Worksheet 12: alur layar, blueprint wireframe, checklist)
 ├── CHANGELOG.md
+├── Laporan_Worksheet_12_BRImo.docx  (laporan Worksheet 12)
 ├── index.html              (mengarahkan ke src/index.html untuk GitHub Pages)
 ├── src/                    (source code aplikasi Eksperimen B: index.html)
 ├── prototype-ws12/         (kode prototype Worksheet 12 versi asli)
@@ -42,6 +43,7 @@ Hubungan: Worksheet 8 (User Need) → PRD → UX-SPEC → DESIGN-SYSTEM dan INTE
 
 | Item | Link |
 |---|---|
+| Laporan Worksheet 12 | [Laporan_Worksheet_12_BRImo.docx](Laporan_Worksheet_12_BRImo.docx) |
 | Dokumentasi wireframe | [WIREFRAME.md](WIREFRAME.md) |
 | Kode prototype Worksheet 12 (asli, 8 layar) | [prototype-ws12/index.html](prototype-ws12/index.html) · demo: https://dwiferdi-292.github.io/BRImo-UX-Redesign/prototype-ws12/ (juga https://candid-gecko-094b06.netlify.app) |
 | Aplikasi Eksperimen B (9 layar) | [src/index.html](src/index.html) · demo: https://dwiferdi-292.github.io/BRImo-UX-Redesign/ |
