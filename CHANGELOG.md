@@ -2,6 +2,14 @@
 
 Format mengikuti Keep a Changelog. Hanya mencatat perubahan yang benar-benar terjadi.
 
+## [2026-12-09] Kelengkapan dokumen UX Skill (v1.1)
+
+### Diubah
+- UX-SPEC: PAGE-08 Riwayat Transaksi dilengkapi; flow 5.3 (perbaikan data) dan 5.4 (riwayat dan bukti); subbagian 6.1–6.4; Responsive Experience per Desktop/Tablet/Mobile; Empty States per kondisi.
+- DESIGN-SYSTEM v1.1: bagian 7 dibagi menjadi 7.1 Ringkasan Konfirmasi, 7.2 Indikator Langkah, 7.3 Indikator Status Transaksi.
+- INTERACTION-SPEC v1.1: 3.3 Field Interaction, 3.4 Duplicate Submission Prevention, 11 Empty State Interaction, 12 Responsive Interaction, 13 Data Consistency, 14 Interaction Completion Rules.
+- ACCEPTANCE-CRITERIA v1.1: AC-023–025 (UX), AC-031–034 (Design System), AC-035/036/038 (non-fungsional), AC-039–043 (edge case), Release Acceptance, dan Test Execution Report. Kriteria baru berstatus Not Tested.
+
 ## [2026-12-09] Struktur repository
 
 ### Diubah

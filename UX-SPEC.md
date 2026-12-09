@@ -185,7 +185,17 @@ Pengguna memiliki bukti transaksi.
 Melihat kembali status dan detail transaksi sebelumnya (FR-06).
 
 ### Information Components
-Belum dirancang. Perlu keputusan scope dan desain.
+- Petunjuk singkat: "Ketuk transaksi untuk melihat bukti atau memeriksa statusnya."
+- Daftar transaksi (terbaru di atas): nama penerima, nominal, tanggal dan waktu, label status (Berhasil / Diproses).
+- Empty state: "Belum ada transaksi."
+
+### User Actions
+- Ketuk transaksi berstatus Berhasil untuk membuka Bukti Transaksi.
+- Ketuk transaksi berstatus Diproses untuk membuka Status Belum Pasti.
+- Kembali ke Beranda.
+
+### Expected Outcome
+Pengguna dapat memastikan kembali transaksi yang sudah dilakukan tanpa harus mengingat nomor referensi (US5).
 
 ---
 
@@ -211,24 +221,78 @@ Belum dirancang. Perlu keputusan scope dan desain.
 
 Tidak ada tombol pengulangan transaksi pada alur ini.
 
+## 5.3 Flow: Memperbaiki Data di Konfirmasi
+
+1. Pengguna di halaman Konfirmasi menemukan data yang salah.
+2. Ubah pada kartu Penerima → Menu Transfer; Ubah pada kartu Nominal atau Ubah Data → Input Detail.
+3. Data sebelumnya tetap terisi; pengguna hanya memperbaiki bagian yang salah.
+4. Lanjutkan → Konfirmasi menampilkan data terbaru.
+
+## 5.4 Flow: Melihat Riwayat dan Bukti
+
+1. Beranda → Riwayat (menu atau navigasi bawah).
+2. Pilih transaksi.
+3. Transaksi berhasil → Bukti Transaksi; transaksi diproses → Status Belum Pasti.
+4. Kembali ke Beranda.
+
 ---
 
 # 6. User Interaction Requirements
 
 Detail perilaku ada di [INTERACTION-SPEC.md](INTERACTION-SPEC.md).
 
+## 6.1 Transfer Input
+
+- Nomor rekening hanya menerima angka dan otomatis dikelompokkan per 4 digit.
+- Penerima tersimpan dapat dipilih tanpa mengetik.
+- Nominal memakai pemisah ribuan dan chip nominal cepat (50 rb, 100 rb, 500 rb, 1 jt).
+- Pesan kesalahan tampil langsung di bawah kolom yang bermasalah.
+
+## 6.2 Confirmation Interaction
+
+- Konfirmasi adalah satu-satunya jalan menuju verifikasi.
+- Setiap kartu memiliki tombol Ubah yang langsung menuju halaman terkait.
+- Banner "Transaksi belum diproses" selalu tampil sebelum verifikasi.
+
+## 6.3 Transaction Status Interaction
+
+- Status Berhasil dan Belum Pasti memakai ikon, judul, dan warna berbeda.
+- Status Belum Pasti hanya menawarkan Periksa Status dan Hubungi Bantuan, tanpa tombol ulang transaksi.
+- Hasil pemeriksaan status menampilkan jam pemeriksaan.
+
+## 6.4 Feedback Interaction
+
+- Indikator langkah 1–4 dari 4 pada alur transfer.
+- Toast untuk menu yang belum tersedia dan untuk Simpan Bukti (simulasi).
+- Indikator proses saat verifikasi simulasi.
+
 ---
 
 # 7. Responsive Experience
 
-Fokus pada mobile (lebar 390 px pada prototype). Pada tablet dan desktop, aplikasi tampil di tengah dengan lebar tetap seperti ponsel.
+Fokus pada mobile karena BRImo adalah aplikasi ponsel.
+
+## Desktop
+Aplikasi tampil di tengah layar dalam bingkai ponsel 390 px. Panel peneliti (mode Wireframe/Visual, lompat layar, skenario simulasi) tampil di sisi kiri.
+
+## Tablet
+Sama seperti desktop untuk lebar layar di atas 760 px: bingkai ponsel di tengah dan panel peneliti di samping.
+
+## Mobile
+Di bawah 760 px, aplikasi memenuhi seluruh layar tanpa bingkai dan tanpa scroll horizontal; panel peneliti pindah ke bawah aplikasi. Tombol utama berada di bilah bawah tetap agar mudah dijangkau ibu jari.
 
 ---
 
 # 8. Empty States
 
-- Riwayat Transaksi kosong: tampil pesan bahwa belum ada transaksi.
-- Daftar penerima tersimpan kosong: bagian disembunyikan.
+### Empty Transfer Form
+Kolom rekening dan nominal menampilkan contoh format ("Contoh: 1234 5678 9012 345", "Rp 0"); tombol Lanjutkan ke Konfirmasi nonaktif sampai nominal valid.
+
+### Empty Saved Recipients
+Jika belum ada penerima tersimpan, bagian "Penerima tersimpan" disembunyikan.
+
+### Empty Transaction History
+Riwayat Transaksi yang kosong menampilkan pesan "Belum ada transaksi." dan tombol Kembali ke Beranda.
 
 ---
 
@@ -255,4 +319,4 @@ Fokus pada mobile (lebar 390 px pada prototype). Pada tablet dan desktop, aplika
 - Tidak mengklaim sebagai desain resmi BRI.
 - Tidak meminta PIN, OTP, password, atau data perbankan asli.
 - Tidak menambah fitur di luar kebutuhan Worksheet 1–8.
-- Hasil usability test belum tersedia; tidak ada Worksheet usability test pada proyek ini.
+- Usability testing terhadap prototype dilaporkan terpisah pada Worksheet 13.

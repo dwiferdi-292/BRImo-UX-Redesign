@@ -2,7 +2,7 @@
 
 ## Project: BRImo UX Redesign — Konfirmasi Transfer
 
-**Version:** 1.0
+**Version:** 1.1
 **Referensi:** [PRD.md](PRD.md), [UX-SPEC.md](UX-SPEC.md)
 **Status:** Draft
 
@@ -151,6 +151,8 @@ Latar gelap, teks putih, tampil sekitar 2 detik, untuk umpan balik ringan.
 
 # 7. Komponen Khusus Konfirmasi
 
+## 7.1 Ringkasan Konfirmasi
+
 | Komponen | Spesifikasi |
 |---|---|
 | Banner pengingat | Latar `--soft`, ikon info, teks "Transaksi belum diproses sebelum Anda memverifikasi" |
@@ -158,7 +160,23 @@ Latar gelap, teks putih, tampil sekitar 2 detik, untuk umpan balik ringan.
 | Blok rekening | Label kecil + nomor 20 px, spasi huruf lebar |
 | Blok nominal | Angka 32 px `--pri-d` + terbilang miring 12 px |
 | Baris total | Garis tebal di atas, label dan angka tebal |
+
+## 7.2 Indikator Langkah
+
+| Komponen | Spesifikasi |
+|---|---|
 | Indikator langkah | Empat segmen; segmen selesai berwarna `--pri` |
+| Label langkah | Teks kecil "n dari 4 · Nama langkah" di sisi kanan indikator |
+
+## 7.3 Indikator Status Transaksi
+
+| Status | Spesifikasi |
+|---|---|
+| Berhasil | Ikon centang dalam lingkaran berwarna `--ok`, judul "Transfer Berhasil" |
+| Belum Pasti | Ikon jam berwarna `--warn`, judul "Status Transfer Belum Pasti", banner peringatan `--warnbg` |
+| Label status di Riwayat | Teks "Berhasil" atau "Diproses" dengan warna status yang sama |
+
+Status selalu dibedakan dengan ikon dan teks, tidak hanya dengan warna.
 
 ---
 

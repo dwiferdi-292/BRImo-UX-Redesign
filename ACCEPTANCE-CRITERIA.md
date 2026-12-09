@@ -2,7 +2,7 @@
 
 ## Project: BRImo UX Redesign — Konfirmasi Transfer
 
-**Version:** 1.0
+**Version:** 1.1
 **Status:** Draft
 
 **References:**
@@ -126,17 +126,85 @@ Pesan status dan kesalahan menggunakan bahasa mudah dipahami (NFR-02).
 **Priority:** Must Have · **Verification:** Manual Test
 Aplikasi dapat digunakan pada layar smartphone (NFR-03).
 
+### AC-023 — Feedback
+**Priority:** Must Have · **Verification:** Manual Test
+Setiap tindakan utama (Lanjutkan, Ubah, Konfirmasi, Periksa Status, Simpan Bukti) memberi respons yang terlihat: perpindahan halaman, pesan, atau toast.
+
+### AC-024 — Empty State
+**Priority:** Should Have · **Verification:** Manual Test
+Given riwayat tidak berisi transaksi, When Riwayat Transaksi dibuka, Then tampil pesan "Belum ada transaksi." dan tombol Kembali ke Beranda.
+
+### AC-025 — Pemulihan Kesalahan Input
+**Priority:** Must Have · **Verification:** Manual Test
+Given pesan kesalahan rekening atau nominal tampil, When pengguna memperbaiki isian, Then pesan hilang dan tombol lanjut kembali aktif tanpa memuat ulang halaman.
+
 ---
 
-# 5. Non-Functional Criteria
+# 5. Design System Acceptance Criteria
+
+### AC-031 — Konsistensi Warna
+**Priority:** Must Have · **Verification:** Visual Inspection
+Warna primer, netral, dan semantik memakai token DESIGN-SYSTEM; tidak ada warna di luar token.
+
+### AC-032 — Konsistensi Tipografi
+**Priority:** Must Have · **Verification:** Visual Inspection
+Ukuran dan ketebalan huruf mengikuti skala DESIGN-SYSTEM; nominal di Konfirmasi memakai ukuran terbesar.
+
+### AC-033 — Konsistensi Komponen
+**Priority:** Must Have · **Verification:** Visual Inspection
+Tombol, input, kartu, banner, dan toast memakai gaya yang sama di semua halaman.
+
+### AC-034 — Indikator Status
+**Priority:** Must Have · **Verification:** Visual Inspection
+Status Berhasil dan Belum Pasti dibedakan dengan ikon, warna, dan teks, tidak hanya dengan warna.
+
+---
+
+# 6. Non-Functional Criteria
 
 ### AC-030 — Tanpa Data Perbankan Asli
 **Priority:** Must Have · **Verification:** Manual Test
 Aplikasi tidak memproses transaksi nyata, tidak mengakses API bank, dan tidak meminta data rahasia (NFR-04).
 
+### AC-035 — Performa
+**Priority:** Should Have · **Verification:** Manual Test
+Perpindahan antarhalaman terasa instan (tanpa jeda yang terlihat) kecuali animasi verifikasi simulasi sekitar 1,5 detik.
+
+### AC-036 — Konsistensi Data Antarhalaman
+**Priority:** Must Have · **Verification:** Automated Test
+Rekening, nama, nominal, dan keterangan yang tampil di Konfirmasi, Status, Bukti, dan Riwayat selalu sama dengan data yang diisi.
+
+### AC-038 — Aksesibilitas Dasar
+**Priority:** Should Have · **Verification:** Visual Inspection
+Teks utama memiliki kontras cukup, area sentuh tombol minimal 44 px, dan tombol ikon memiliki label aksesibel.
+
 ---
 
-# 6. Test Scenarios and Verification
+# 7. Edge Case Acceptance Criteria
+
+### AC-039 — Saldo Tidak Mencukupi
+**Priority:** Must Have · **Verification:** Manual Test
+Given nominal ditambah biaya melebihi saldo, Then pesan "Saldo tidak mencukupi" tampil dan tombol Lanjutkan ke Konfirmasi nonaktif.
+
+### AC-040 — Transfer Antarbank
+**Priority:** Must Have · **Verification:** Manual Test
+Given pengguna memilih Antarbank, Then bank tujuan wajib dipilih dan biaya administrasi Rp 2.500 tampil di Detail, Konfirmasi, dan Bukti.
+
+### AC-041 — Pemeriksaan Status Berulang
+**Priority:** Must Have · **Verification:** Manual Test
+Given status Belum Pasti, When Periksa Status ditekan pertama kali, Then tampil hasil "masih diproses" beserta jam pemeriksaan; When ditekan lagi, Then status berubah menjadi Berhasil. Tidak ada transaksi baru yang dibuat.
+
+### AC-042 — Ketukan Ganda
+**Priority:** Must Have · **Verification:** Manual Test
+Given verifikasi atau pemeriksaan status sedang berjalan, When tombol ditekan lagi, Then ketukan diabaikan sehingga tidak terjadi transaksi ganda.
+
+### AC-043 — Transaksi Diproses di Riwayat
+**Priority:** Should Have · **Verification:** Manual Test
+Given transaksi berstatus diproses di Riwayat, When diketuk, Then halaman Status Belum Pasti terbuka, bukan Bukti Transaksi.
+
+---
+
+# 8. Test Scenarios and Verification
 
 | Skenario | Langkah | Hasil yang diharapkan |
 |---|---|---|
@@ -144,13 +212,51 @@ Aplikasi tidak memproses transaksi nyata, tidak mengakses API bank, dan tidak me
 | Perbaikan | Konfirmasi → Ubah → ubah nominal → kembali | Data baru tampil di Konfirmasi |
 | Belum pasti | Pilih skenario belum pasti → ulangi alur | Status Belum Pasti tanpa tombol ulang |
 | Validasi | Rekening pendek, nominal kecil | Pesan kesalahan, tombol nonaktif |
+| Antarbank | Pilih Antarbank → bank → rekening → nominal | Biaya Rp 2.500 tampil hingga Bukti |
+| Riwayat | Beranda → Riwayat → ketuk transaksi | Bukti (berhasil) atau Status Belum Pasti (diproses) |
 
 ---
 
-# 7. Release Acceptance Sign-off
+# 9. Release Acceptance
+
+Aplikasi dinyatakan memenuhi versi 1.0 apabila:
+
+1. Seluruh kriteria Must Have lulus pengujian.
+2. Tidak ada bug kritis yang menghalangi alur transfer utama.
+3. Data yang tampil di Konfirmasi, Status, Bukti, dan Riwayat konsisten.
+4. Status Belum Pasti tidak pernah menawarkan pengulangan transaksi.
+5. Tidak ada input PIN, OTP, password, atau data perbankan asli.
+6. Tampilan konsisten dengan DESIGN-SYSTEM pada layar smartphone.
+
+Kriteria Should Have dan Could Have yang belum terpenuhi dicatat sebagai pekerjaan lanjutan dan tidak diklaim selesai.
+
+# 10. Release Acceptance Sign-off
 
 | Item | Status |
 |---|---|
 | Seluruh kriteria Must Have terpenuhi | Lulus pada pengujian otomatis lokal 27 November 2026, kecuali AC-006 sebagian (lihat catatan isu) |
 | Hasil pengujian | Pengujian otomatis Playwright pada Chrome, lebar 390 px; belum ada pengujian pada pengguna nyata |
 | Catatan isu | AC-006: DESIGN-SYSTEM menetapkan nomor rekening 20 px dan nama penerima 19 px sehingga nama lebih kecil dari nomor rekening; perlu diselaraskan pada revisi berikutnya |
+
+---
+
+# 11. Test Execution Report
+
+| Criteria ID | Test Status | Test Evidence | Notes |
+|---|---|---|---|
+| AC-001 – AC-005 | Pass | Pengujian otomatis Playwright, Chrome 390 px (27 Nov 2026) | — |
+| AC-006 | Pass (sebagian) | Pengukuran ukuran huruf otomatis | Nominal 32 px lulus; nama 19 px lebih kecil dari rekening 20 px |
+| AC-007 – AC-015 | Pass | Pengujian otomatis Playwright | — |
+| AC-020, AC-021 | Pass (visual) | Tinjauan visual manual | Belum diukur formal |
+| AC-022 | Pass | Lebar 390 px tanpa scroll horizontal | — |
+| AC-023 – AC-025 | Not Tested | — | Kriteria ditambahkan 9 Des 2026 |
+| AC-031 – AC-034 | Not Tested | — | Kriteria ditambahkan 9 Des 2026 |
+| AC-030 | Pass | Pemeriksaan kode: tidak ada input password | — |
+| AC-035, AC-036, AC-038 | Not Tested | — | Kriteria ditambahkan 9 Des 2026 |
+| AC-039 – AC-043 | Not Tested | — | Kriteria ditambahkan 9 Des 2026 |
+
+Status: Pass (terpenuhi), Fail (belum terpenuhi), Blocked (tidak dapat diuji karena dependensi), Not Tested (belum diuji).
+
+Usability testing dengan pengguna dilaporkan terpisah pada Worksheet 13.
+
+**End of ACCEPTANCE-CRITERIA v1.1**

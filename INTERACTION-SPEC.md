@@ -2,7 +2,7 @@
 
 ## Project: BRImo UX Redesign — Konfirmasi Transfer
 
-**Version:** 1.0
+**Version:** 1.1
 **Status:** Draft
 **References:**
 
@@ -72,6 +72,18 @@ Pesan kesalahan memakai bahasa sederhana dan menyebut cara memperbaikinya. Kegag
 | Valid | Lanjut ke Input Detail |
 
 Input hanya menerima angka, maksimal 16 digit, dikelompokkan per 4 digit.
+
+## 3.3 Field Interaction
+
+| Field | Perilaku |
+|---|---|
+| Tab Sesama BRI / Antarbank | Mengganti jenis transfer; Antarbank menampilkan pilihan bank tujuan |
+| Nomor rekening | Huruf dan simbol diabaikan; pesan kesalahan hilang saat pengguna mengetik lagi |
+| Penerima tersimpan | Mengisi jenis transfer, bank, rekening, dan nama sekaligus; pengguna lalu menekan Lanjutkan |
+
+## 3.4 Duplicate Submission Prevention
+
+Tombol Lanjutkan, Konfirmasi, dan verifikasi tidak dapat memicu proses dua kali selama proses berjalan.
 
 ---
 
@@ -167,3 +179,51 @@ Riwayat transaksi (FR-06): daftar transaksi terbaru di atas. Ketuk transaksi ber
 | Pengguna menekan tombol saat proses berjalan | Diabaikan sampai proses selesai |
 | Rekening sama dengan penerima tersimpan | Nama diisi otomatis dari data tersimpan |
 | Menu yang belum dibuat | Toast informatif |
+
+---
+
+# 11. Empty State Interaction
+
+| Kondisi | Perilaku |
+|---|---|
+| Kolom rekening/nominal kosong | Placeholder contoh format; tombol lanjut nonaktif (nominal) atau pesan wajib diisi saat ditekan (rekening) |
+| Riwayat kosong | Pesan "Belum ada transaksi." dan tombol Kembali ke Beranda |
+| Penerima tersimpan kosong | Bagian disembunyikan |
+
+---
+
+# 12. Responsive Interaction
+
+## Desktop
+Interaksi memakai klik mouse; bingkai ponsel 390 px di tengah layar dengan panel peneliti di samping.
+
+## Tablet
+Interaksi sentuh; tata letak sama seperti desktop.
+
+## Mobile
+Interaksi sentuh; area sentuh tombol minimal 44 px; tombol utama di bilah bawah tetap; keyboard angka muncul untuk kolom rekening dan nominal.
+
+---
+
+# 13. Data Consistency
+
+- Data transfer (jenis, bank, rekening, nama, nominal, keterangan) disimpan dalam satu state selama alur berjalan.
+- Data yang sama ditampilkan di Input Detail, Konfirmasi, Verifikasi, Status, Bukti, dan Riwayat.
+- Perubahan melalui Ubah langsung tercermin di Konfirmasi.
+- Nomor referensi dan waktu dibuat saat Lanjutkan ke Konfirmasi dan tidak berubah setelahnya.
+- Data hanya ada di memori browser; memuat ulang halaman mengembalikan aplikasi ke kondisi awal.
+
+---
+
+# 14. Interaction Completion Rules
+
+Implementasi dianggap selesai apabila:
+
+1. Seluruh alur di UX-SPEC (5.1–5.4) dapat dijalankan dari awal sampai akhir.
+2. Setiap validasi pada bagian 3 dan 4 menampilkan pesan yang sesuai.
+3. Data konsisten di semua halaman (bagian 13).
+4. Status Belum Pasti tidak pernah menawarkan pengulangan transaksi.
+5. Tidak ada input PIN, OTP, atau password.
+6. Kriteria terkait di ACCEPTANCE-CRITERIA terpenuhi.
+
+**End of INTERACTION-SPEC v1.1**
