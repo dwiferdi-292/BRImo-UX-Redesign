@@ -2,6 +2,11 @@
 
 Format mengikuti Keep a Changelog. Hanya mencatat perubahan yang benar-benar terjadi.
 
+## [2026-12-09] Struktur repository
+
+### Diubah
+- Dokumen dipindah ke halaman depan repository: `PRD/PRD_BRImo.md` → `PRD.md`; `UX-Skill/UX-SPEC.md`, `DESIGN-SYSTEM.md`, `INTERACTION-SPEC.md`, `ACCEPTANCE-CRITERIA.md` → root. Isi dokumen tidak berubah; tautan antardokumen disesuaikan.
+
 ## [2026-12-09] Dokumentasi Worksheet 12
 
 ### Ditambahkan

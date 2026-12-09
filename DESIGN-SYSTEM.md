@@ -3,7 +3,7 @@
 ## Project: BRImo UX Redesign — Konfirmasi Transfer
 
 **Version:** 1.0
-**Referensi:** [PRD_BRImo.md](../PRD/PRD_BRImo.md), [UX-SPEC.md](UX-SPEC.md)
+**Referensi:** [PRD.md](PRD.md), [UX-SPEC.md](UX-SPEC.md)
 **Status:** Draft
 
 > Nilai di bawah diambil dari prototype Worksheet 12 yang dibuat sebelumnya. Desain ini terinspirasi tampilan aplikasi perbankan seluler dan **bukan desain resmi BRI**. Nilai identitas resmi BRI tidak dipakai; warna dan logo pada desain ini bukan identitas resmi BRI.

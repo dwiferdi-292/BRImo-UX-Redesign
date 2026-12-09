@@ -6,31 +6,30 @@ Repository ini berisi PRD dan seluruh dokumen UX Skill sebagai masukan untuk AI 
 
 ```
 BRImo-UX-Redesign/
-├── README.md        (PRD lengkap + peta dokumen)
+├── README.md               (PRD lengkap + peta dokumen)
+├── PRD.md                  (Product Requirements Document)
+├── UX-SPEC.md              (UX Skill: pengalaman, IA, spesifikasi halaman)
+├── DESIGN-SYSTEM.md        (UX Skill: warna, tipografi, komponen)
+├── INTERACTION-SPEC.md     (UX Skill: perilaku interaksi)
+├── ACCEPTANCE-CRITERIA.md  (UX Skill: kriteria penerimaan)
+├── AGENTS.md               (instruksi AI coding agent)
+├── WIREFRAME.md            (Worksheet 12: alur layar, blueprint wireframe, checklist)
 ├── CHANGELOG.md
-├── AGENTS.md        (instruksi AI coding agent)
-├── WIREFRAME.md     (Worksheet 12: alur layar, blueprint wireframe, checklist)
-├── PRD/
-│   └── PRD_BRImo.md
-├── UX-Skill/
-│   ├── UX-SPEC.md
-│   ├── DESIGN-SYSTEM.md
-│   ├── INTERACTION-SPEC.md
-│   └── ACCEPTANCE-CRITERIA.md
-├── prototype-ws12/  (prototype Worksheet 12 versi asli, index.html)
-├── docs/            (wireframe/ dan screenshots/ 9 layar)
-└── src/             (source code aplikasi: index.html)
+├── index.html              (mengarahkan ke src/index.html untuk GitHub Pages)
+├── src/                    (source code aplikasi Eksperimen B: index.html)
+├── prototype-ws12/         (kode prototype Worksheet 12 versi asli)
+└── docs/                   (wireframe/ dan screenshots/ 9 layar)
 ```
 
 ## Peta dokumen
 
 | Dokumen | Fungsi |
 |---|---|
-| [PRD/PRD_BRImo.md](PRD/PRD_BRImo.md) | Kebutuhan dan ruang lingkup produk |
-| [UX-Skill/UX-SPEC.md](UX-Skill/UX-SPEC.md) | Pengalaman, struktur, dan alur pengguna |
-| [UX-Skill/DESIGN-SYSTEM.md](UX-Skill/DESIGN-SYSTEM.md) | Aturan visual dan komponen |
-| [UX-Skill/INTERACTION-SPEC.md](UX-Skill/INTERACTION-SPEC.md) | Perilaku interaksi |
-| [UX-Skill/ACCEPTANCE-CRITERIA.md](UX-Skill/ACCEPTANCE-CRITERIA.md) | Kriteria penerimaan dan pengujian |
+| [PRD.md](PRD.md) | Kebutuhan dan ruang lingkup produk |
+| [UX-SPEC.md](UX-SPEC.md) | Pengalaman, struktur, dan alur pengguna |
+| [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md) | Aturan visual dan komponen |
+| [INTERACTION-SPEC.md](INTERACTION-SPEC.md) | Perilaku interaksi |
+| [ACCEPTANCE-CRITERIA.md](ACCEPTANCE-CRITERIA.md) | Kriteria penerimaan dan pengujian |
 | [AGENTS.md](AGENTS.md) | Panduan untuk AI coding agent |
 | [WIREFRAME.md](WIREFRAME.md) | Worksheet 12: alur layar, blueprint wireframe, checklist, interaktivitas |
 | [prototype-ws12/](prototype-ws12/) | Kode prototype Worksheet 12 versi asli |

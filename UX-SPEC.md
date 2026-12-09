@@ -3,7 +3,7 @@
 ## Fitur: BRImo UX Redesign — Konfirmasi Transfer
 
 **Versi:** 1.0
-**Referensi:** [PRD_BRImo.md](../PRD/PRD_BRImo.md) v1.0
+**Referensi:** [PRD.md](PRD.md) v1.0
 **Status:** Draft
 
 > Konsep akademik, bukan produk resmi BRI. Versi 1.1: informasi yang sebelumnya belum pasti telah diputuskan penulis.

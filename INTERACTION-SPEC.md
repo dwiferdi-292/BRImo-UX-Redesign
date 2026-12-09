@@ -6,7 +6,7 @@
 **Status:** Draft
 **References:**
 
-- [PRD_BRImo.md](../PRD/PRD_BRImo.md) v1.0
+- [PRD.md](PRD.md) v1.0
 - [UX-SPEC.md](UX-SPEC.md) v1.0
 - [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md) v1.0
 

@@ -22,11 +22,11 @@ Hal yang harus dipahami:
 
 Baca seluruh dokumen sebelum menulis kode:
 
-1. [PRD/PRD_BRImo.md](PRD/PRD_BRImo.md)
-2. [UX-Skill/UX-SPEC.md](UX-Skill/UX-SPEC.md)
-3. [UX-Skill/DESIGN-SYSTEM.md](UX-Skill/DESIGN-SYSTEM.md)
-4. [UX-Skill/INTERACTION-SPEC.md](UX-Skill/INTERACTION-SPEC.md)
-5. [UX-Skill/ACCEPTANCE-CRITERIA.md](UX-Skill/ACCEPTANCE-CRITERIA.md)
+1. [PRD.md](PRD.md)
+2. [UX-SPEC.md](UX-SPEC.md)
+3. [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md)
+4. [INTERACTION-SPEC.md](INTERACTION-SPEC.md)
+5. [ACCEPTANCE-CRITERIA.md](ACCEPTANCE-CRITERIA.md)
 
 Jika dokumen bertentangan, urutan prioritas: PRD → UX-SPEC → INTERACTION-SPEC → DESIGN-SYSTEM → ACCEPTANCE-CRITERIA.
 
