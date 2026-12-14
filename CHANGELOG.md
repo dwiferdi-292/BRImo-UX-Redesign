@@ -7,7 +7,7 @@ Format mengikuti Keep a Changelog. Hanya mencatat perubahan yang benar-benar ter
 ### Ditambahkan
 - `php/`: versi PHP + MySQL aplikasi (index.php, config.php, db.php, api/transaksi.php) dengan skema dan data contoh `php/database/brimo_transfer.sql`. Tampilan tetap memakai `src/index.html`; rekening dan riwayat transaksi diambil dari database, transaksi baru disimpan lewat API.
 - `COMPARISON.md`: perbandingan Eksperimen A (PRD Only) dan B (PRD + UX Skill), dengan tangkapan layar berdampingan di `docs/perbandingan/`.
-- `pengujian-ux/`: kuesioner (SUS + pernyataan halaman Konfirmasi), panduan bukti penyebaran, template analisa hasil kuesioner (Excel dengan rumus SUS), dan analisa UX (evaluasi heuristik). Diisi dengan 5 respons Google Form (SUS rata-rata 72,5).
+- `pengujian-ux/`: kuesioner (SUS + pernyataan halaman Konfirmasi), panduan bukti penyebaran, template analisa hasil kuesioner (Excel dengan rumus SUS), dan analisa UX (evaluasi heuristik). Diisi dengan 6 respons Google Form (SUS rata-rata 69,2) dan screenshot bukti penyebaran.
 - README: bagian Versi PHP + MySQL dan struktur repository diperbarui.
 
 ### Pengujian

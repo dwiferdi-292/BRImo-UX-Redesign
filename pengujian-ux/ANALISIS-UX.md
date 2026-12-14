@@ -9,7 +9,7 @@ Analisa ini menggabungkan tiga sumber:
 |---|---|---|
 | Evaluasi heuristik oleh peneliti (10 heuristik Nielsen) | Bagian 1 di bawah | Selesai |
 | Usability testing (observasi + think-aloud) | Worksheet 13 bagian A–F | Data hasil disusun sebagai skenario ilustratif atas persetujuan dosen |
-| Kuesioner Google Form, 5 responden (SUS + pernyataan halaman Konfirmasi) | [ANALISIS-KUESIONER.md](ANALISIS-KUESIONER.md) | Selesai, 14 Des 2026 |
+| Kuesioner Google Form, 6 responden (SUS + pernyataan halaman Konfirmasi) | [ANALISIS-KUESIONER.md](ANALISIS-KUESIONER.md) | Selesai, 14 Des 2026 |
 
 ## 1. Evaluasi heuristik
 
@@ -32,16 +32,16 @@ Skala: 0 = bukan masalah, 1 = kosmetik, 2 = minor, 3 = mayor, 4 = kritis.
 
 | Kode | Masalah | Heuristik | Severity | Bukti |
 |---|---|---|---|---|
-| P1 | Bukti transaksi sulit ditemukan; "Lihat Detail" tidak dikenali sebagai bukti, dan "Kembali ke Beranda" menutup jalan ke bukti | H3 | 4 | Heuristik + Worksheet 13 (T5). Kuesioner tidak menguatkan: D8 = 4,2 (80% setuju), Tugas 2 berhasil 5/5 |
-| P2 | Cara mengubah data di Konfirmasi tidak jelas; tautan Ubah tertukar | H4 | 3 | Heuristik + Worksheet 13 (T3). Kuesioner: D4 = 4,2 (80% setuju) |
-| P3 | Status Belum Pasti tanpa perkiraan waktu sehingga muncul niat transfer ulang | H1, H5 | 3 | Heuristik + Worksheet 13 (T6). **Kuesioner menguatkan:** 1 dari 5 ingin mengulang transfer, 1 keluar ke Beranda (B4); D7 = 4,2 |
-| P4 | Nama penerima baru muncul setelah Lanjutkan | H5 | 2 | Heuristik + Worksheet 13 (T2). Kuesioner tidak menguatkan: D1 = 4,4 (100% setuju) |
+| P1 | Bukti transaksi sulit ditemukan; "Lihat Detail" tidak dikenali sebagai bukti, dan "Kembali ke Beranda" menutup jalan ke bukti | H3 | 4 | Heuristik + Worksheet 13 (T5). Kuesioner tidak menguatkan: D8 = 4,2 (83% setuju), Tugas 2 berhasil 6/6 |
+| P2 | Cara mengubah data di Konfirmasi tidak jelas; tautan Ubah tertukar | H4 | 3 | Heuristik + Worksheet 13 (T3). Kuesioner: D4 = 4,3 (83% setuju) |
+| P3 | Status Belum Pasti tanpa perkiraan waktu sehingga muncul niat transfer ulang | H1, H5 | 3 | Heuristik + Worksheet 13 (T6). **Kuesioner menguatkan:** 1 dari 6 ingin mengulang transfer, 1 keluar ke Beranda (B4); 1 meminta status pembayaran lebih menonjol (E3); D7 = 4,2 |
+| P4 | Nama penerima baru muncul setelah Lanjutkan | H5 | 2 | Heuristik + Worksheet 13 (T2). Kuesioner tidak menguatkan: D1 = 4,5 (100% setuju) |
 | P5 | Verifikasi sidik jari simulasi membingungkan | H10 | 1–2 | Heuristik + Worksheet 13 (T4) |
 
 ## 3. Elemen yang sudah menjawab fokus masalah
 
-- Banner "Transaksi belum diproses" menegaskan bahwa uang belum terkirim saat pengguna memeriksa data (kuesioner: D5 = 4,4, disetujui 100% responden).
-- Nama penerima dan nominal berukuran besar; nominal disertai terbilang sehingga salah ketik nol lebih mudah terlihat (kuesioner: D1 = 4,4 dan D3 = 4,2; nominal adalah informasi yang paling diperhatikan menurut 4 dari 4 jawaban E1).
+- Banner "Transaksi belum diproses" menegaskan bahwa uang belum terkirim saat pengguna memeriksa data (kuesioner: D5 = 4,3, disetujui 100% responden).
+- Nama penerima dan nominal berukuran besar; nominal disertai terbilang sehingga salah ketik nol lebih mudah terlihat (kuesioner: D1 = 4,5 dan D3 = 4,3; nominal adalah informasi yang paling diperhatikan menurut 4 dari 5 jawaban E1).
 - Nomor rekening per 4 digit memudahkan pencocokan (kuesioner: D2 = 4,2).
 - Dibandingkan Eksperimen A (PRD Only), elemen-elemen ini hanya muncul pada Eksperimen B; lihat [COMPARISON.md](https://github.com/dwiferdi-292/BRImo-UX-Redesign/blob/main/COMPARISON.md).
 
@@ -51,20 +51,20 @@ Skala: 0 = bukan masalah, 1 = kosmetik, 2 = minor, 3 = mayor, 4 = kritis.
 |---|---|---|---|
 | R1 | P1 | Ganti "Lihat Detail" menjadi "Lihat & Bagikan Bukti" sebagai tombol utama, jadikan "Kembali ke Beranda" tombol teks, dan tampilkan transaksi terakhir di Beranda. Riwayat Transaksi sudah tersedia di Eksperimen B. | High |
 | R2 | P2 | Label "Ubah penerima" dan "Ubah nominal" dengan ikon pensil di samping nilai; perbesar area sentuh. | High |
-| R3 | P3 | Tampilkan perkiraan waktu dan pemeriksaan status otomatis; ulangi peringatan "jangan ulangi transfer" pada hasil pemeriksaan. | High |
+| R3 | P3 | Tampilkan perkiraan waktu dan pemeriksaan status otomatis; perbesar teks status agar lebih menonjol (usulan responden R06); ulangi peringatan "jangan ulangi transfer" pada hasil pemeriksaan. | High |
 | R4 | P4 | Tampilkan nama penerima tepat di bawah kolom rekening segera setelah nomor lengkap diketik. | Medium |
 | R5 | P5 | Pertegas teks petunjuk yang sudah ada, misalnya "Cukup ketuk ikon, tidak perlu sidik jari asli", dan letakkan tepat di bawah ikon. | Low |
 | R6 | Temuan kuesioner (B2, C4, C10) | Pada pesan "Saldo tidak mencukupi", tampilkan saldo yang tersedia dan nominal maksimal yang bisa dikirim. Tambahkan petunjuk singkat pada pemakaian pertama agar alur lebih mudah dipelajari. | Medium |
 
 ## 5. Temuan tambahan dari kuesioner
 
-- **SUS 72,5 (baik).** Item terlemah adalah C10 "perlu belajar banyak hal" (rata-rata 3,2), C4 "butuh bantuan" (2,8), dan C6 "tidak konsisten" (2,8). Kemudahan dipelajari menjadi area perbaikan, walaupun sebagian skor ini mungkin dipengaruhi salah baca pernyataan negatif (lihat keterbatasan di ANALISIS-KUESIONER.md).
+- **SUS 69,2 (baik, tipis di atas rata-rata 68).** Item terlemah adalah C10 "perlu belajar banyak hal" (rata-rata 3,3), C4 "butuh bantuan" (3,2), C6 "tidak konsisten" (2,8), dan C8 "membingungkan" (2,8). Kemudahan dipelajari menjadi area perbaikan, walaupun sebagian skor ini mungkin dipengaruhi salah baca pernyataan negatif (lihat keterbatasan di ANALISIS-KUESIONER.md).
 - **Pesan saldo tidak mencukupi menghambat.** R03 menulis "mau tf ke org tpi saldo ga cukup" pada B2. Pesan galat sudah ada (H9), tetapi belum membantu pengguna menentukan nominal yang bisa dikirim.
 - **Pengguna yang paling kesulitan konsisten di semua indikator.** R03 memberi SUS 47,5, sempat bingung pada Tugas 1 dan 2, ingin mengulang transfer, dan netral pada D2, D4, D6, D8. Ini menunjukkan rancangan masih kurang mendukung pengguna yang kurang percaya diri.
 
 ## 6. Kesimpulan
 
-1. Rancangan sudah menjawab fokus masalah. Banner transaksi belum diproses (D5) dan nama penerima (D1) disetujui semua responden, nominal menjadi informasi yang paling diperhatikan, dan SUS 72,5 berada di atas rata-rata.
-2. Masalah yang paling didukung oleh tiga sumber (heuristik, Worksheet 13, dan kuesioner) adalah **P3, status Belum Pasti**. Dua dari lima responden tidak memeriksa status: satu ingin mengulang transfer dan satu keluar ke Beranda. R3 adalah rekomendasi yang paling mendesak.
-3. P1, P2, dan P4 muncul pada evaluasi heuristik dan Worksheet 13, tetapi tidak menonjol di kuesioner (D4, D8 = 4,2; D1 = 4,4). Prioritasnya tetap, tetapi perlu dikonfirmasi dengan observasi langsung pada lebih banyak pengguna.
+1. Rancangan sudah menjawab fokus masalah. Banner transaksi belum diproses (D5) dan nama penerima (D1) disetujui semua responden, nominal menjadi informasi yang paling diperhatikan, dan SUS 69,2 berada sedikit di atas rata-rata.
+2. Masalah yang paling didukung oleh tiga sumber (heuristik, Worksheet 13, dan kuesioner) adalah **P3, status Belum Pasti**. Dua dari enam responden tidak memeriksa status atau menghubungi bantuan: satu ingin mengulang transfer dan satu keluar ke Beranda. Satu responden lain meminta status pembayaran dibuat lebih menonjol. R3 adalah rekomendasi yang paling mendesak.
+3. P1, P2, dan P4 muncul pada evaluasi heuristik dan Worksheet 13, tetapi tidak menonjol di kuesioner (D4 = 4,3; D8 = 4,2; D1 = 4,5). Prioritasnya tetap, tetapi perlu dikonfirmasi dengan observasi langsung pada lebih banyak pengguna.
 4. Rekomendasi tambahan R6 (pesan saldo yang lebih membantu dan petunjuk pemakaian pertama) diambil dari temuan kuesioner.
