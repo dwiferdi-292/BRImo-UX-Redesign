@@ -18,6 +18,9 @@ BRImo-UX-Redesign/
 ├── Laporan_Worksheet_12_BRImo.docx  (laporan Worksheet 12)
 ├── index.html              (mengarahkan ke src/index.html untuk GitHub Pages)
 ├── src/                    (source code aplikasi Eksperimen B: index.html)
+├── php/                    (versi PHP + MySQL: index.php, api/, database/brimo_transfer.sql)
+├── COMPARISON.md           (perbandingan PRD Only vs PRD + UX Skill)
+├── pengujian-ux/           (kuesioner, bukti penyebaran, analisa kuesioner, analisa UX)
 ├── prototype-ws12/         (kode prototype Worksheet 12 versi asli)
 └── docs/                   (wireframe/ dan screenshots/ 9 layar)
 ```
@@ -34,6 +37,9 @@ BRImo-UX-Redesign/
 | [AGENTS.md](AGENTS.md) | Panduan untuk AI coding agent |
 | [WIREFRAME.md](WIREFRAME.md) | Worksheet 12: alur layar, blueprint wireframe, checklist, interaktivitas |
 | [prototype-ws12/](prototype-ws12/) | Kode prototype Worksheet 12 versi asli |
+| [COMPARISON.md](COMPARISON.md) | Perbandingan Eksperimen A (PRD Only) dan B (PRD + UX Skill) |
+| [php/README.md](php/README.md) | Versi PHP + MySQL dan cara menjalankannya |
+| [pengujian-ux/](pengujian-ux/) | Pengujian UX: kuesioner, bukti penyebaran, analisa hasil kuesioner, analisa UX |
 | [CHANGELOG.md](CHANGELOG.md) | Catatan perubahan |
 
 Hubungan: Worksheet 8 (User Need) → PRD → UX-SPEC → DESIGN-SYSTEM dan INTERACTION-SPEC → ACCEPTANCE-CRITERIA; AGENTS.md mengarahkan agent memakai semuanya.
@@ -58,11 +64,12 @@ Alur utama: Beranda → Menu Transfer → Input Detail → **Konfirmasi Detail T
 |---|---|
 | PRD dan UX Skill | Selesai (versi 1.1, seluruh keputusan terbuka telah diputuskan penulis) |
 | Source code | Selesai (aplikasi statis, `src/index.html`), lulus pengujian otomatis lokal |
-| Deployment | Selesai (GitHub Pages) |
+| Versi PHP + MySQL | Selesai (`php/`), diuji lokal |
+| Deployment | Selesai (GitHub Pages, versi statis) |
 
 ## Menjalankan aplikasi
 
-**Teknologi:** HTML, CSS, dan JavaScript statis dalam satu berkas (`src/index.html`). Tanpa backend, tanpa dependensi, tanpa langkah build.
+**Teknologi:** HTML, CSS, dan JavaScript statis dalam satu berkas (`src/index.html`). Versi statis ini tanpa backend dan tanpa langkah build. Versi PHP + MySQL ada di folder `php/` (lihat di bawah).
 
 **Menjalankan lokal:**
 
@@ -79,6 +86,16 @@ Berkas `src/index.html` juga dapat dibuka langsung di browser. Gunakan tampilan 
 **Demo online (GitHub Pages):** https://dwiferdi-292.github.io/BRImo-UX-Redesign/
 
 Untuk deploy ulang: Settings > Pages > Deploy from a branch > `main` / root. Berkas `index.html` di root mengarahkan ke `src/index.html`.
+
+### Versi PHP + MySQL
+
+Folder [`php/`](php/) menjalankan aplikasi yang sama dengan data rekening dan riwayat transaksi dari database MySQL. Transaksi baru disimpan lewat `php/api/transaksi.php`.
+
+1. Salin repository ke `htdocs` XAMPP, lalu jalankan Apache dan MySQL.
+2. Impor `php/database/brimo_transfer.sql` di phpMyAdmin.
+3. Buka `http://localhost/<nama-folder>/php/`.
+
+Panduan lengkap: [php/README.md](php/README.md). GitHub Pages tidak menjalankan PHP, sehingga demo online tetap memakai versi statis: https://dwiferdi-292.github.io/BRImo-UX-Redesign/
 
 ---
 
